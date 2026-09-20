@@ -2,7 +2,7 @@
 
                                term  ::=  "𝘪𝘯𝘷𝘦𝘳𝘴𝘦" "𝘰𝘧" argument
 
-                                       |  argument<NO_WHITESPACE>"⁻¹"       (2) 
+                                       |  argument<NO_WHITESPACE>"⁻¹"   (2) 
 
                                        ;
 

@@ -2,6 +2,6 @@
   "version": "0.0.0",
   "repository": "https://github.com/djalbat/inverses",
   "dependencies": {
-    "composition": "0.0"
+    "collections": "0.0"
   }
 }
