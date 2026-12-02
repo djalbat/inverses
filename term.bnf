@@ -1,8 +1,8 @@
 
 
-                               term  ::=  "𝘪𝘯𝘷𝘦𝘳𝘴𝘦" "𝘰𝘧" argument
+                               term  ::=  argument<NO_WHITESPACE>"⁻¹"   (26)
 
-                                       |  argument<NO_WHITESPACE>"⁻¹"   (2) 
+                                       |  "𝘪𝘯𝘷𝘦𝘳𝘴𝘦" "𝘰𝘧" argument       (25)
 
                                        ;
 
